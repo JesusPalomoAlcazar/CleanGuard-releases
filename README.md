@@ -3,7 +3,8 @@
 Utilidad de mantenimiento para Windows 11: limpieza de archivos temporales y cachés, gestor de programas
 de inicio, limpiador del registro con copia de seguridad previa e instalación de actualizaciones de Windows y de
 programas (con winget), reparación de Windows (DISM, SFC, chkdsk y puntos de restauración), mantenimiento (Windows Update, red y
-componentes) y diagnóstico de discos, memoria y batería.
+componentes), diagnóstico de discos, memoria y batería, ficha del hardware
+del equipo con datos en vivo y prueba de velocidad de disco.
 
 Desarrollado por [Jesús Palomo](https://jesuspalomoalcazar.github.io/).
 
@@ -69,4 +70,7 @@ reparar el registro, instalar actualizaciones y ejecutar las herramientas de rep
   completa del disco y la prueba de memoria se programan para el reinicio y se pueden anular antes. Reiniciar
   Windows Update no borra sus carpetas: las guarda con otro nombre. Antes de restablecer la red se guarda tu
   configuración actual en un archivo.
+- **Hardware** solo lee datos: no cambia nada. La ficha que se copia no incluye números de serie.
+- **Rendimiento** mide la velocidad del disco con un archivo temporal. Antes de empezar te dice cuánto escribirá como
+  máximo y te pide confirmación; el archivo se borra al terminar o si cancelas.
 - Todo queda registrado en `%LocalAppData%\CleanGuard\logs`.
